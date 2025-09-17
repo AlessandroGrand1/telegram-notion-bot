@@ -1,0 +1,4 @@
+python-telegram-bot[rate-limiter]==22.3
+notion-client
+python-dateutil
+python-dotenv
