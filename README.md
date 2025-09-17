@@ -3,6 +3,7 @@
 Telegram → Notion bot. Paste/forward items in Telegram and create rows in a Notion database.
 
 DM your bot: /todo buy milk → you should get a Notion URL back.
+
 In a group: reply to any message with /todo → a Notion task appears (Source link if group is public)
 
 ## Quick start
